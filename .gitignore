@@ -2,6 +2,8 @@
 build/
 versions/**/build/
 versions/**/.gradle/
+versions/**/run/
+outputs/archive/
 .idea/
 *.out
 *.log

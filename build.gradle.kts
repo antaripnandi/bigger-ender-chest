@@ -22,6 +22,10 @@ val fabricApiVersions = mapOf(
     "26.1.2" to "0.155.2+26.1.2",
     "26.1.1" to "0.155.2+26.1.2",
     "1.21.11" to "0.141.5+1.21.11",
+    "1.21.1" to "0.116.14+1.21.1",
+    "1.20.6" to "0.100.8+1.20.6",
+    "1.20.4" to "0.97.2+1.20.4",
+    "1.20.1" to "0.92.2+1.20.1",
 )
 
 val javaVersion = when {
@@ -50,13 +54,24 @@ dependencies {
     modImplementation("net.fabricmc.fabric-api:fabric-api:${fabricApiVersions[mcVersion] ?: "0.161.0+26.3"}")
 }
 
+val minecraftDependency = when (mcVersion) {
+    "26.3" -> ">=26.3"
+    "26.2" -> ">=26.2 <26.3"
+    "26.1.2" -> ">=26.1 <26.2"
+    "1.21.1" -> ">=1.21.1 <=1.21.11"
+    "1.20.6" -> ">=1.20.5 <=1.20.6"
+    "1.20.4" -> ">=1.20.2 <=1.20.4"
+    "1.20.1" -> ">=1.20 <=1.20.1"
+    else -> mcVersion
+}
+
 tasks.processResources {
     inputs.property("version", project.version)
-    inputs.property("minecraft_version", mcVersion)
+    inputs.property("minecraft_version", minecraftDependency)
     filesMatching("fabric.mod.json") {
         expand(
             "version" to project.version,
-            "minecraft_version" to mcVersion
+            "minecraft_version" to minecraftDependency
         )
     }
 }
