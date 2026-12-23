@@ -24,16 +24,17 @@
 
 ## 📥 Downloadable Jars (All Versions)
 
-Pre-compiled releases for every supported Minecraft version line are included directly in the [`outputs/`](outputs/) folder:
+Download the current releases from the matching Modrinth version links below.
 
 | Minecraft Version | Mod Version | Download Jar | Supported Game Versions |
 | :--- | :--- | :--- | :--- |
-| **Minecraft 26.3** | `0.1.0+mc26.3` | [Download](outputs/biggerenderchest-26.3-0.1.0+mc26.3.jar) | `26.3` (Latest) |
-| **Minecraft 26.2** | `0.1.0+mc26.2` | [Download](outputs/biggerenderchest-26.2-0.1.0+mc26.2.jar) | `26.2` |
-| **Minecraft 26.1.x** | `1.0.0` | [Download](outputs/biggerenderchest-fabric-26.1-to-26.1.x.jar) | `26.1`, `26.1.1`, `26.1.2` |
-| **Minecraft 1.21.x** | `1.0.0` | [Download](outputs/biggerenderchest-fabric-1.21.1-to-1.21.11.jar) | `1.21.1` – `1.21.11` |
-| **Minecraft 1.20.5 – 1.20.6** | `1.0.0` | [Download](outputs/biggerenderchest-fabric-1.20.5-to-1.20.6.jar) | `1.20.5`, `1.20.6` |
-| **Minecraft 1.20 – 1.20.4** | `1.0.0` | [Download](outputs/biggerenderchest-fabric-1.20.0-to-1.20.4.jar) | `1.20`, `1.20.1`, `1.20.2`, `1.20.3`, `1.20.4` |
+| **Minecraft 26.3** | `0.1.1+mc26.3` | [Download](https://modrinth.com/mod/bigger-ender-chest/version/DfNqOIoc) | `26.3` |
+| **Minecraft 26.2** | `0.1.1+mc26.2` | [Download](https://modrinth.com/mod/bigger-ender-chest/version/NWkDpIsj) | `26.2` |
+| **Minecraft 26.1.x** | `0.1.1+mc26.1.2` | [Download](https://modrinth.com/mod/bigger-ender-chest/version/zM9xvXlT) | `26.1`, `26.1.1`, `26.1.2` |
+| **Minecraft 1.21.x** | `0.1.1+mc1.21.1` | [Download](https://modrinth.com/mod/bigger-ender-chest/version/SSDWHiip) | `1.21.1` – `1.21.11` |
+| **Minecraft 1.20.5 – 1.20.6** | `0.1.1+mc1.20.6` | [Download](https://modrinth.com/mod/bigger-ender-chest/version/oiqyDnEl) | `1.20.5`, `1.20.6` |
+| **Minecraft 1.20.2 – 1.20.4** | `0.1.1+mc1.20.4` | [Download](https://modrinth.com/mod/bigger-ender-chest/version/qqZrjTnO) | `1.20.2`, `1.20.3`, `1.20.4` |
+| **Minecraft 1.20 – 1.20.1** | `0.1.1+mc1.20.1` | [Download](https://modrinth.com/mod/bigger-ender-chest/version/u6OWjJhg) | `1.20`, `1.20.1` |
 | **Minecraft 1.19.x** | `1.0.0` | [Download](outputs/biggerenderchest-fabric-1.19.x.jar) | `1.19`, `1.19.1`, `1.19.2`, `1.19.3`, `1.19.4` |
 | **Minecraft 1.18.x** | `1.0.0` | [Download](outputs/biggerenderchest-fabric-1.18.x.jar) | `1.18`, `1.18.1`, `1.18.2` |
 | **Minecraft 1.17.x** | `1.0.0` | [Download](outputs/biggerenderchest-fabric-1.17.x.jar) | `1.17`, `1.17.1` |
